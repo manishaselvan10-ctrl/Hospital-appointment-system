@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #edf3f8;
+    color: #26384a;
+    line-height: 1.6;
+}
+
+
+h1 {
+    background: #123653;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    text-decoration: none;
+    color: #123653;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #159a9c;
+}
+
+
+[ng-view] {
+    min-height: 75vh;
+    padding: 40px 7%;
+}
+
+
+h2 {
+    color: #123653;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+
+.home-banner {
+    width: 100%;
+    margin-bottom: 35px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.home-banner img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+    border-radius: 15px;
+}
+
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+
+form {
+    background: white;
+    max-width: 650px;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    margin-top: 20px;
+}
+
+label {
+    display: inline-block;
+    font-weight: 600;
+    color: #24445e;
+    margin-bottom: 5px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 7px;
+    margin-bottom: 15px;
+    border: 1px solid #d5e0e9;
+    border-radius: 8px;
+    background: #f9fbfd;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #159a9c;
+}
+
+button,
+.hero-btn {
+    background: #087e8b;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+.hero-btn:hover {
+    background: #07576b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    margin-top: 20px;
+}
+
+th {
+    background: #123653;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #e5edf3;
+}
+
+tr:hover {
+    background: #eff7fa;
+}
+
+img {
+    max-width: 100%;
+}
+
+.contact-page > h1 {
+    margin-bottom: 24px;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 36px;
+}
+
+.contact-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+footer {
+    background: #123653;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+@media(max-width: 768px) {
+
+    h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    [ng-view] {
+        padding: 20px;
+    }
+
+    .home-banner img {
+        height: 240px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .contact-image {
+        height: 280px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}

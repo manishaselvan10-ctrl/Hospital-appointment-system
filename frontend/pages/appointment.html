@@ -1,0 +1,71 @@
+<div ng-controller="AppointmentController">
+
+    <h2>Book Your Appointment</h2>
+
+    <form ng-submit="bookAppointment()">
+
+        <label>Patient Name:</label><br>
+        <input type="text"
+               ng-model="appointment.name"
+               required>
+        <br><br>
+
+        <label>Age:</label><br>
+        <input type="number"
+               ng-model="appointment.age"
+               min="1"
+               max="100"
+               required>
+        <br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel"
+               ng-model="appointment.mobile"
+               ng-pattern="/^[0-9]{10}$/"
+               maxlength="10"
+               required>
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email"
+               ng-model="appointment.email"
+               required>
+        <br><br>
+
+        <label>Select Doctor:</label><br>
+
+        <select ng-model="appointment.doctor" required>
+
+            <option value="">Select Doctor</option>
+            <option value="Dr. NIVETHAr">Dr. NIVETHAr</option>
+            <option value="Dr. MANISHA">Dr. MANISHA</option>
+            <option value="Dr. KAVI">Dr. KAVI</option>
+            <option value="Dr. ABINAYA">Dr. ABINAYA</option>
+
+        </select>
+
+        <br><br>
+
+        <label>Appointment Date:</label><br>
+
+        <input type="date"
+               ng-model="appointment.date"
+               required>
+
+        <br><br>
+
+        <label>Appointment Time:</label><br>
+
+        <input type="time"
+               ng-model="appointment.time"
+               required>
+
+        <br><br>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+
+    <h3>{{message}}</h3>
+
+</div>

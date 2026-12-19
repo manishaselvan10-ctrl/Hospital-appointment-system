@@ -1,0 +1,42 @@
+<div ng-controller="AppointmentController" ng-init="loadAppointments()">
+
+    <h1>My Appointments</h1>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Patient Name</th>
+            <th>Age</th>
+            <th>Mobile</th>
+            <th>Email</th>
+            <th>Doctor</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Action</th>
+        </tr>
+
+        <tr ng-repeat="a in appointments">
+
+            <td>{{a.name}}</td>
+            <td>{{a.age}}</td>
+            <td>{{a.mobile}}</td>
+            <td>{{a.email}}</td>
+            <td>{{a.doctor}}</td>
+            <td>{{a.date}}</td>
+            <td>{{a.time}}</td>
+
+            <td>
+                <button ng-click="cancelAppointment(a._id)">
+                    Cancel
+                </button>
+            </td>
+
+        </tr>
+
+    </table>
+
+    <p ng-if="appointments.length === 0">
+        No Appointments Found!
+    </p>
+
+</div>
